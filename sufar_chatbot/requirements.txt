@@ -1,0 +1,5 @@
+flask
+flask-cors
+python-dotenv
+threadpoolctl==3.5.0
+groq
