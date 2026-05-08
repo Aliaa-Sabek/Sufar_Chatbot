@@ -2388,6 +2388,252 @@
         "Based on everything you've shared, here's my recommendation 🎯:\n\nI'll match you with:\n✅ The best hotel fitting your budget & preferences\n✅ Top activities near your hotel\n✅ Estimated total trip cost\n\nCould you confirm your city and budget one more time so I give you the most accurate recommendation? 🏨",
         "بناءً على كل ما شاركتني إياه، إليك توصيتي 🎯:\n\nسأوفر لك:\n✅ أفضل فندق يناسب ميزانيتك وتفضيلاتك\n✅ أبرز الأنشطة القريبة من فندقك\n✅ التكلفة التقديرية الإجمالية للرحلة\n\nهل تأكد المدينة والميزانية مرة أخرى لأعطيك أدق توصية؟ 🏨"
       ]
+    },
+    {
+      "tag": "travel_agencies_general",
+      "patterns": [
+        "What travel agencies do you have?",
+        "Show me travel agencies",
+        "Which travel agencies work with Sufar?",
+        "Recommended travel agencies",
+        "Partner travel agencies",
+        "ما هي شركات السياحة المتوفرة؟",
+        "عايز شركة سياحة",
+        "ما هي أفضل شركات السياحة؟",
+        "الشركات السياحية المتعاونة مع سفر",
+        "اقترح لي شركة سياحة"
+      ],
+      "responses": [
+        "Sufar works with 50+ travel agencies! 🏢\n\nWe partner with top agencies including:\n⭐ Bastet Travel — Expert historical tours (Rating: 4.9★)\n⭐ Luxor Travels — Comfortable tours with balloon rides (Rating: 4.8★)\n⭐ Shahin Tours Hurghada — Red Sea specialists (Rating: 4.9★)\n⭐ RA Holiday Tours — Excellent value & professional (Rating: 4.9★)\n⭐ Memphis Tours — Luxury & professional (Rating: 4.6★)\n⭐ Rayna Tours Dubai — Dubai desert safaris (Rating: 4.8★)\n\nTell me your destination or interests, and I'll recommend the perfect agency! 🌍",
+        "سفر يعمل مع أكثر من 50 شركة سياحة! 🏢\n\nنتعاون مع أفضل الشركات بما فيها:\n⭐ باستت تراڤيل — جولات تاريخية متخصصة (4.9★)\n⭐ لوكسور تراڤيلز — جولات مريحة برحلات بالون (4.8★)\n⭐ شاهين تورز الغردقة — متخصصون البحر الأحمر (4.9★)\n⭐ آر إيه هوليداي تورز — قيمة ممتازة واحترافية (4.9★)\n⭐ ممفيس تورز — فخامة واحترافية (4.6★)\n⭐ رينا تورز دبي — متخصصون سفاري دبي (4.8★)\n\nأخبرني بوجهتك أو اهتماماتك، وسأرشح لك الشركة المثالية! 🌍"
+      ]
+    },
+    {
+      "tag": "travel_agencies_egypt",
+      "patterns": [
+        "Travel agencies in Egypt",
+        "Egyptian travel agencies",
+        "Where can I book tours in Egypt?",
+        "شركات سياحة في مصر",
+        "شركات مصرية متخصصة",
+        "أين أحجز رحلات في مصر",
+        "أفضل شركات السياحة المصرية"
+      ],
+      "responses": [
+        "Top travel agencies in Egypt 🇪🇬:\n\n⭐ Bastet Travel (Rating: 4.9★)\n   → Expert historical tours, ancient Egypt specialist\n   → Phone: +201550191399\n   → Website: bastettravel.com\n\n⭐ Luxor Travels (Rating: 4.8★)\n   → Comfortable tours, hot air balloon experiences\n   → Phone: +201224689271\n   → Website: luxortravels.com\n\n⭐ Shahin Tours Hurghada (Rating: 4.9★)\n   → Red Sea diving, well-organized tours\n   → Phone: +201152322664\n   → Website: shahintourshurghada.com\n\n⭐ RA Holiday Tours (Rating: 4.9★)\n   → Professional tours, coral reef diving\n   → Phone: +201122911218\n   → Website: raholiday.com\n\n⭐ Memphis Tours (Rating: 4.6★)\n   → Luxury tours, highly professional\n   → Phone: +20 100 999 9067\n   → Website: memphistours.com\n\nWhich destination interests you? I'll connect you! 🌍",
+        "أفضل شركات السياحة في مصر 🇪🇬:\n\n⭐ باستت تراڤيل (4.9★)\n   → جولات تاريخية متخصصة، خبير مصر القديمة\n   → الهاتف: +201550191399\n   → الموقع: bastettravel.com\n\n⭐ لوكسور تراڤيلز (4.8★)\n   → جولات مريحة، تجارب بالون الهواء الساخن\n   → الهاتف: +201224689271\n   → الموقع: luxortravels.com\n\n⭐ شاهين تورز الغردقة (4.9★)\n   → غوص البحر الأحمر، جولات منظمة\n   → الهاتف: +201152322664\n   → الموقع: shahintourshurghada.com\n\n⭐ آر إيه هوليداي تورز (4.9★)\n   → جولات احترافية، غوص الشعاب المرجانية\n   → الهاتف: +201122911218\n   → الموقع: raholiday.com\n\n⭐ ممفيس تورز (4.6★)\n   → جولات فاخرة، احترافية عالية جداً\n   → الهاتف: +20 100 999 9067\n   → الموقع: memphistours.com\n\nأي وجهة تهمك؟ سأوصلك بهم! 🌍"
+      ]
+    },
+    {
+      "tag": "travel_agencies_saudi",
+      "patterns": [
+        "Travel agencies in Saudi Arabia",
+        "Saudi travel agencies",
+        "Best agencies Jeddah",
+        "شركات سياحة السعودية",
+        "شركات سياحية جدة",
+        "أماكن حجز الرحلات السعودية"
+      ],
+      "responses": [
+        "Top travel agencies in Saudi Arabia 🇸🇦:\n\nWe recommend local Saudi agencies for:\n✅ Hajj & Umrah packages\n✅ City tours in Riyadh, Jeddah\n✅ Red Sea diving\n✅ Desert safaris\n✅ Historical sites\n\nFor Jeddah specifically:\n• Direct booking with major hotels\n• Local tourism offices\n• Al-Balad historic district tours\n• Red Sea diving centers\n\nWhich city in Saudi Arabia interests you most? Riyadh, Jeddah, Makkah, or Madinah?\n\nI can help arrange tours and accommodations! 🌟",
+        "أفضل شركات السياحة في السعودية 🇸🇦:\n\nنوصي بالشركات السعودية المحلية لـ:\n✅ باقات الحج والعمرة\n✅ جولات المدن في الرياض وجدة\n✅ غوص البحر الأحمر\n✅ سفاري الصحراء\n✅ المعالم التاريخية\n\nفي جدة خاصة:\n• الحجز المباشر مع الفنادق الكبرى\n• مكاتب السياحة المحلية\n• جولات حي البلد التاريخي\n• مراكز الغوص بالبحر الأحمر\n\nأي مدينة سعودية تهمك أكثر؟ الرياض، جدة، مكة، أو المدينة؟\n\nيمكنني مساعدتك في ترتيب الجولات والإقامة! 🌟"
+      ]
+    },
+    {
+      "tag": "travel_agencies_uae",
+      "patterns": [
+        "Travel agencies in UAE",
+        "Dubai travel agencies",
+        "Abu Dhabi tour operators",
+        "شركات سياحة الإمارات",
+        "شركات سياحية دبي",
+        "أماكن حجز الرحلات في الإمارات"
+      ],
+      "responses": [
+        "Top travel agencies in UAE 🇦🇪:\n\n⭐ Rayna Tours Dubai (Rating: 4.8★)\n   → Desert safaris, city tours, exclusive experiences\n   → Phone: +97142087444\n   → Website: raynatours.com\n\n⭐ Alemirates Tours (Rating: 4.6★)\n   → Dubai city tours, desert experiences\n   → Phone: +971581320909\n   → Website: alemiratestours.com\n\n⭐ Dubai Tour Services (Rating: 4.5★)\n   → Dune bashing, helicopter tours, yacht cruises\n\nSpecialties:\n✅ Desert safaris in Dubai\n✅ City tours & shopping\n✅ Beach activities\n✅ Theme parks (Universal, Ferrari World)\n✅ Yacht cruises & water sports\n\nWhich activity interests you most? 🌴",
+        "أفضل شركات السياحة في الإمارات 🇦🇪:\n\n⭐ رينا تورز دبي (4.8★)\n   → سفاري الصحراء، جولات المدينة، تجارب حصرية\n   → الهاتف: +97142087444\n   → الموقع: raynatours.com\n\n⭐ الإمارات تورز (4.6★)\n   → جولات دبي، تجارب الصحراء\n   → الهاتف: +971581320909\n   → الموقع: alemiratestours.com\n\n⭐ خدمات جولات دبي (4.5★)\n   → رحلات الكثبان، جولات الهليكوبتر، رحلات اليخت\n\nالتخصصات:\n✅ سفاري الصحراء في دبي\n✅ جولات المدينة والتسوق\n✅ أنشطة الشاطئ\n✅ الملاهي (يونيفرسال، فيراري وورلد)\n✅ رحلات اليخت والرياضات المائية\n\nأي نشاط يهمك أكثر؟ 🌴"
+      ]
+    },
+    {
+      "tag": "activities_istanbul",
+      "patterns": [
+        "What to do in Istanbul",
+        "Things to do in Istanbul",
+        "Activities in Istanbul",
+        "Tourist attractions Istanbul",
+        "Istanbul sightseeing",
+        "Best places Istanbul",
+        "إيه أشوف في إسطنبول",
+        "ماذا أزور في إسطنبول",
+        "أنشطة إسطنبول",
+        "أماكن سياحية إسطنبول",
+        "برنامج سياحي إسطنبول"
+      ],
+      "responses": [
+        "Top things to do in Istanbul 🕌:\n  ⭐ Hagia Sophia\n  • Blue Mosque & Sultanahmet\n  • Grand Bazaar Shopping\n  • Bosphorus Cruise\n  • Turkish Hammam & Spa\n  • Street Food Tour\n\nWant hotel recommendations in Istanbul too?",
+        "أبرز الأنشطة في إسطنبول 🕌:\n  ⭐ آيا صوفيا\n  • الجامع الأزرق والسلطان أحمد\n  • تسوق الجراند بازار\n  • رحلة البوسفور\n  • الحمام التركي والسبا\n  • جولة الطعام الشارعي\n\nهل تريد توصيات فنادق في إسطنبول أيضاً؟"
+      ]
+    },
+    {
+      "tag": "activities_tokyo",
+      "patterns": [
+        "What to do in Tokyo",
+        "Things to do in Tokyo",
+        "Activities in Tokyo",
+        "Tourist attractions Tokyo",
+        "Tokyo sightseeing",
+        "Best places Tokyo",
+        "إيه أشوف في طوكيو",
+        "ماذا أزور في طوكيو",
+        "أنشطة طوكيو",
+        "أماكن سياحية طوكيو",
+        "برنامج سياحي طوكيو"
+      ],
+      "responses": [
+        "Top things to do in Tokyo 🗾:\n  ⭐ Shibuya Crossing\n  • Tokyo Tower\n  • Senso-ji Temple\n  • Akihabara District\n  • Tsukiji Fish Market\n  • Traditional Japanese Culture\n\nWant hotel recommendations in Tokyo too?",
+        "أبرز الأنشطة في طوكيو 🗾:\n  ⭐ تقاطع شيبويا\n  • برج طوكيو\n  • معبد سينسوجي\n  • حي أكيهابارا\n  • سوق تسوكيجي السمك\n  • الثقافة اليابانية التقليدية\n\nهل تريد توصيات فنادق في طوكيو أيضاً؟"
+      ]
+    },
+    {
+      "tag": "activities_paris",
+      "patterns": [
+        "What to do in Paris",
+        "Things to do in Paris",
+        "Activities in Paris",
+        "Tourist attractions Paris",
+        "Paris sightseeing",
+        "Best places Paris",
+        "إيه أشوف في باريس",
+        "ماذا أزور في باريس",
+        "أنشطة باريس",
+        "أماكن سياحية باريس",
+        "برنامج سياحي باريس"
+      ],
+      "responses": [
+        "Top things to do in Paris 🗼:\n  ⭐ Eiffel Tower\n  • Louvre Museum\n  • Arc de Triomphe\n  • Notre-Dame Cathedral\n  • Seine River Cruise\n  • Montmartre District\n\nWant hotel recommendations in Paris too?",
+        "أبرز الأنشطة في باريس 🗼:\n  ⭐ برج إيفل\n  • متحف اللوفر\n  • قوس النصر\n  • كاتدرائية نوتردام\n  • رحلة نهر السين\n  • حي مونمارتر\n\nهل تريد توصيات فنادق في باريس أيضاً؟"
+      ]
+    },
+    {
+      "tag": "activities_rome",
+      "patterns": [
+        "What to do in Rome",
+        "Things to do in Rome",
+        "Activities in Rome",
+        "Tourist attractions Rome",
+        "Rome sightseeing",
+        "Best places Rome",
+        "إيه أشوف في روما",
+        "ماذا أزور في روما",
+        "أنشطة روما",
+        "أماكن سياحية روما",
+        "برنامج سياحي روما"
+      ],
+      "responses": [
+        "Top things to do in Rome 🏛️:\n  ⭐ Colosseum\n  • Vatican Museums & Sistine Chapel\n  • Roman Forum\n  • Trevi Fountain\n  • Spanish Steps\n  • Historic Italian Cuisine\n\nWant hotel recommendations in Rome too?",
+        "أبرز الأنشطة في روما 🏛️:\n  ⭐ الكولوسيوم\n  • متاحف الفاتيكان وكنيسة سيستين\n  • المنتدى الروماني\n  • نافورة تريفي\n  • الدرجات الإسبانية\n  • المطبخ الإيطالي التاريخي\n\nهل تريد توصيات فنادق في روما أيضاً؟"
+      ]
+    },
+    {
+      "tag": "activities_barcelona",
+      "patterns": [
+        "What to do in Barcelona",
+        "Things to do in Barcelona",
+        "Activities in Barcelona",
+        "Tourist attractions Barcelona",
+        "Barcelona sightseeing",
+        "Best places Barcelona",
+        "إيه أشوف في برشلونة",
+        "ماذا أزور في برشلونة",
+        "أنشطة برشلونة",
+        "أماكن سياحية برشلونة",
+        "برنامج سياحي برشلونة"
+      ],
+      "responses": [
+        "Top things to do in Barcelona 🏖️:\n  ⭐ Sagrada Familia\n  • Park Güell\n  • Las Ramblas Street\n  • Barcelona Beach\n  • Gothic Quarter\n  • Tapas & Spanish Wine\n\nWant hotel recommendations in Barcelona too?",
+        "أبرز الأنشطة في برشلونة 🏖️:\n  ⭐ كنيسة ساجرادا فاميليا\n  • حديقة جويل\n  • شارع لاس رامبلاس\n  • شاطئ برشلونة\n  • الحي القوطي\n  • المقبلات الإسبانية والنبيذ\n\nهل تريد توصيات فنادق في برشلونة أيضاً؟"
+      ]
+    },
+    {
+      "tag": "help_organize_trip",
+      "patterns": [
+        "How can you help me organize my trip?",
+        "كيف تستطيع مساعدتي في تنظيم رحلتي؟",
+        "كيفية تخطيط رحلة",
+        "help me plan my trip",
+        "أساعدني في تخطيط رحلتي",
+        "كيف أبدأ في التخطيط؟",
+        "How do I start planning?",
+        "ماذا تفعل بالضبط؟",
+        "What exactly do you do?"
+      ],
+      "responses": [
+        "I help you organize your trip! Here's how:\n\n✈️ Step 1: Tell me your destination city\n🏨 Step 2: Share your budget & dates\n🗺️ Step 3: I recommend hotels & activities\n💳 Step 4: Book directly through our partners\n\nLet's start - which city interests you? 🌍",
+        "أساعدك في تنظيم رحلتك! إليك الخطوات:\n\n✈️ الخطوة 1: أخبرني بالمدينة المقصودة\n🏨 الخطوة 2: شارك ميزانيتك والتواريخ\n🗺️ الخطوة 3: أرشح لك فنادق وأنشطة\n💳 الخطوة 4: احجز مباشرة عبر شركاؤنا\n\nلنبدأ - أي مدينة تهمك؟ 🌍"
+      ]
+    },
+    {
+      "tag": "trip_planning_process",
+      "patterns": [
+        "How does the trip planning work?",
+        "خطوات التخطيط للرحلة",
+        "شرح عملية التخطيط",
+        "كيف تعمل عملية الحجز؟",
+        "How does booking work?",
+        "طريقة العمل",
+        "What's the process?"
+      ],
+      "responses": [
+        "Here's how we plan trips:\n\n1️⃣ Choose your destination\n2️⃣ Tell me budget, dates & interests\n3️⃣ I'll show you 2-3 best hotels\n4️⃣ Confirm your choice\n5️⃣ Book immediately with secure payment\n\nWhich step would you like help with?",
+        "إليك عملية التخطيط:\n\n1️⃣ اختر وجهتك\n2️⃣ أخبرني الميزانية والتواريخ والاهتمامات\n3️⃣ سأعرض عليك أفضل فنادق\n4️⃣ أكد اختيارك\n5️⃣ احجز فوراً بدفع آمن\n\nأي خطوة تحتاج مساعدة بها؟"
+      ]
+    },
+    {
+      "tag": "quick_city_question",
+      "patterns": [
+        "Tell me about Cairo",
+        "Tell me about Dubai",
+        "حدثني عن القاهرة",
+        "حدثني عن دبي",
+        "ماذا عن إسطنبول؟",
+        "What about Istanbul?",
+        "Quick info about London",
+        "معلومات سريعة عن لندن"
+      ],
+      "responses": [
+        "Which city? 🌍\n\nPopular options:\n• Cairo (ancient history)\n• Dubai (luxury & modern)\n• Istanbul (East meets West)\n• Paris (romance)\n• London (culture)\n• Tokyo (tech & tradition)\n\nTell me the city and I'll help! 🏙️",
+        "أي مدينة؟ 🌍\n\nخيارات شهيرة:\n• القاهرة (تاريخ عريق)\n• دبي (فخامة وحداثة)\n• إسطنبول (الشرق والغرب)\n• باريس (رومانسية)\n• لندن (ثقافة)\n• طوكيو (تكنولوجيا وتقاليد)\n\nأخبرني المدينة وسأساعدك! 🏙️"
+      ]
+    },
+    {
+      "tag": "budget_guide",
+      "patterns": [
+        "Budget for a trip",
+        "كم تكلفة الرحلة؟",
+        "Average cost of a trip",
+        "ميزانية مناسبة للسفر",
+        "How much should I spend?",
+        "كم أصرف على الفندق؟"
+      ],
+      "responses": [
+        "Budget breakdown:\n\n💰 Budget Hotels: $30-60/night\n💰 Mid-range: $60-150/night\n💰 Luxury: $150+/night\n\nTotal trip cost = Hotel + Activities + Food\n\nTell me your budget and destination - I'll find perfect options! 💳",
+        "تقسيم الميزانية:\n\n💰 فنادق اقتصادية: 30-60$ ليلة\n💰 متوسط: 60-150$ ليلة\n💰 فاخر: 150$ فأكثر ليلة\n\nتكلفة الرحلة = فندق + أنشطة + طعام\n\nأخبرني ميزانيتك ووجهتك - سأجد أفضل خيارات! 💳"
+      ]
+    },
+    {
+      "tag": "duration_question",
+      "patterns": [
+        "How many days should I stay?",
+        "كم يوماً يجب أن أقضيها؟",
+        "Best duration for a trip",
+        "أفضل عدد أيام للرحلة",
+        "How long to visit Cairo?",
+        "كم يوم في دبي؟"
+      ],
+      "responses": [
+        "Recommended stay duration:\n\n🏛️ Historical sites: 3-4 days\n🏖️ Beach destination: 5-7 days\n🏙️ City tour: 2-3 days\n🏝️ Island resort: 7-10 days\n\nWhere are you planning to go? 🌍",
+        "مدة الإقامة الموصى بها:\n\n🏛️ مواقع تاريخية: 3-4 أيام\n🏖️ وجهة شاطئية: 5-7 أيام\n🏙️ جولة مدينة: 2-3 أيام\n🏝️ منتجع جزيرة: 7-10 أيام\n\nإلى أين تخطط؟ 🌍"
+      ]
     }
   ]
 }
